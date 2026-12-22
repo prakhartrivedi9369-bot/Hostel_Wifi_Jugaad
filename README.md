@@ -22,7 +22,7 @@ Hostel networks often drop the connection, sometimes in the middle of a download
 
 ```bash
 git clone https://github.com/prakhartrivedi9369-bot/Hostel_Wifi_Jugaad.git
-cd <repo-name>
+cd Hostel_Wifi_Jugaad
 chmod +x wifi-autologin.sh
 ```
 
